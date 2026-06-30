@@ -11,4 +11,5 @@ public interface CustomerWithDataRepository extends JpaRepository<CustomerWithDa
 
   Optional<CustomerWithData> findByPhoneNumber(String phoneNumber);
 
+
 }

@@ -16,4 +16,5 @@ public class ErrorResponse {
     private LocalDateTime timestamp;
     private HttpStatus errorCode;
     private String message;
+    private String details;
 }
